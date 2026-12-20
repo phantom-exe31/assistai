@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --color-midnight: #090d16; --color-slate: #151e2e; --color-electric: #377dff;
+  --color-ice: #8ab4ff; --color-cloud: #e7ecf5; --color-muted: #8995a8;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body { background: var(--color-midnight); color: var(--color-cloud); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-electric); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,28 @@
+# Optional: Render "Blueprint". Secrets are NOT stored here; set them in the Render dashboard.
+services:
+  - type: web
+    name: assistai-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: BUSINESS_NAME
+        value: Demo Company
+      - key: FRONTEND_ORIGIN
+        value: https://phantom-exe31.github.io
+      - key: AI_PROVIDER
+        value: mock
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_MODEL
+        sync: false
+      - key: AI_BASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
